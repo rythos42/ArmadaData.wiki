@@ -5,6 +5,9 @@ Here's how to use the Armada Vassal module to manually type less into the entry 
 * Place ship, squadron and upgrade cards **above and below the map**.
 * Place **upgrade cards to the right of the ship** they belong to.
 
+# Known Issues
+* If you and your opponent have the same squadrons, the squadrons section of the fleet lists will need adjusting.
+
 # Details
 
 ## Cards and squadrons
