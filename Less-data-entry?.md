@@ -4,6 +4,7 @@ Here's how to use the Armada Vassal module to manually type less into the entry 
 * **Don't delete squadrons** when they die.
 * Place ship, squadron and upgrade cards **above and below the map**.
 * Place **upgrade cards to the right of the ship** they belong to.
+* **Don't worry about discarded cards**, they don't need any special handling.
 
 # Known Issues
 * If you and your opponent have the same squadrons, the squadrons section of the fleet lists will need adjusting.
