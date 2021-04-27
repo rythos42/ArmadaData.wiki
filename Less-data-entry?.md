@@ -22,3 +22,5 @@ The count of squadrons on the table are used to determine how many of each squad
 ## Objectives
 Objectives which are in the play area at the top of the map will be automatically filled in belonging to the top player. Similar with the bottom player. If you remove these objectives from the play area, as we usually do, you will have to manually select these when submitting results.
 
+An objective somewhere in the middle of the table will be selected as the played objective. Usually this is placed beside the map, off to the side, equally between both players.
+
