@@ -1,10 +1,11 @@
 Here's how to use the Armada Vassal module to manually type less into the entry form.
 
 # Summary
-* **Don't delete squadrons** when they die.
-* Leave your **objectives in the play area**.
+* Place your **played objective** on the side of the map, in the middle.
 * Place ship, squadron and upgrade cards **above and below the map**.
+* Leave your **fleet objectives in the play area**, with your fleet.
 * Place **upgrade cards to the right of the ship** they belong to.
+* **Don't delete squadrons** when they die.
 * **Don't worry about discarded cards**, they don't need any special handling.
 
 # Known Issues
