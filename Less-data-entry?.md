@@ -7,6 +7,7 @@ Here's how to use the Armada Vassal module to manually type less into the entry 
 * Place **upgrade cards to the right of the ship** they belong to.
 * **Don't delete squadrons** when they die.
 * **Don't worry about discarded cards**, they don't need any special handling.
+* Spawn your own cards.
 
 # Known Issues
 * If you and your opponent have the same squadrons, the squadrons section of the fleet lists will need adjusting.
@@ -15,6 +16,8 @@ Here's how to use the Armada Vassal module to manually type less into the entry 
 
 ## Ship Cards and Upgrades
 The location of your ship, squadron and upgrade cards are used to determine what is in each person's fleet. Cards above the map belong to one player, cards below the map belong to another. Cards to the right of a ship card are considered to belong to that ship.
+
+If you let your opponent spawn your cards, they will be selected as the owner of that fleet. Sometimes I do this for a friend while I'm waiting, so I just have to know to fix it before uploading.
 
 ## Squadrons
 The count of squadrons on the table are used to determine how many of each squadron you had in your fleet. If you delete them, the fleet won't show the correct count. As well, mirror matches are currently not well supported -- the count of squadrons will likely be very off for each player.
